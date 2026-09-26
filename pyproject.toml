@@ -5,6 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "aiohttp>=3.10",
+    "azure-identity>=1.19",
+    "msgraph-sdk>=1.0",
     "ipython>=9.15.0",
     "matplotlib>=3.11.0",
     "matplotlib-venn>=1.1.2",
